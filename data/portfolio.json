@@ -8,9 +8,223 @@
     "Webサイト",
     "サムネイル",
     "ロゴ",
-    "グラフィック",
-    "ツール",
     "その他"
   ],
-  "works": []
+  "works": [
+    {
+      "id": "60326bd1-0a71-492d-bbd7-37d23ce6c139",
+      "title": "マイクラ コマンドサイト",
+      "category": "Webサイト",
+      "description": "TikTok ギフト妨害時に使用するマイクラコマンド\n個数、モブの距離設定をして簡単にコピー&ペーストで利用が出来る設計",
+      "url": "",
+      "images": [
+        "images/60326bd1-0a71-492d-bbd7-37d23ce6c139-f73d0328-9e70-4d2c-8536-1fd7a006a55b.webp",
+        "images/60326bd1-0a71-492d-bbd7-37d23ce6c139-619a49e8-4a6e-46ef-8b24-7ff3356834c6.webp"
+      ],
+      "published": true
+    },
+    {
+      "id": "96903118-74a0-4132-a194-de63924564cb",
+      "title": "事務所 LP",
+      "category": "Webサイト",
+      "description": "TikTok 事務所オーディション専用LP\n※ロゴの作成含む",
+      "url": "",
+      "images": [
+        "images/96903118-74a0-4132-a194-de63924564cb-7180247c-ead1-4564-9354-c97fb513930d.webp"
+      ],
+      "published": true
+    },
+    {
+      "id": "14c0e9d2-3e8a-4898-b270-a3a92a80d8b9",
+      "title": "運営専用マイクラコマンドサイト",
+      "category": "Webサイト",
+      "description": "サポート時に簡単に利用が出来るように、コマンドブロック向けのコマンドサイト\nコマンドを選択 → コマンドブロックの設定条件の表示 + コマンド生成",
+      "url": "",
+      "images": [
+        "images/14c0e9d2-3e8a-4898-b270-a3a92a80d8b9-86f21022-8bf6-4f04-958b-16cc694f403b.webp"
+      ],
+      "published": true
+    },
+    {
+      "id": "a3c8bd78-4f8c-4fa2-a11c-9d929d6a028e",
+      "title": "運営専用 資料保管サイト",
+      "category": "Webサイト",
+      "description": "資料の保管 / 新規追加が1つで完結\nサイト閲覧は専用のパスワードでないとログイン不可",
+      "url": "",
+      "images": [
+        "images/a3c8bd78-4f8c-4fa2-a11c-9d929d6a028e-77f13b98-db06-4385-aff3-3269d6bb76ad.webp",
+        "images/a3c8bd78-4f8c-4fa2-a11c-9d929d6a028e-d88334db-5f52-4223-9327-b75e488e8e03.webp"
+      ],
+      "published": true
+    },
+    {
+      "id": "065de7ba-4c69-4a41-8d6b-e71fb152f439",
+      "title": "甘犬もか 公式HP",
+      "category": "Webサイト",
+      "description": "個人活動での公式HP\n配信で使用している素材/BGMなどのクレジットの掲載/過去に受けた案件の一覧などの掲載あり",
+      "url": "https://ams-v-livers.github.io/amainu_moka_hp/#home",
+      "images": [
+        "images/065de7ba-4c69-4a41-8d6b-e71fb152f439-e5ee701a-098b-4d4f-a244-d3ffa10775a1.webp"
+      ],
+      "published": true
+    },
+    {
+      "id": "0f77d4ce-bb66-4af4-89cd-e3a616c4d35f",
+      "title": "甘犬もか 公式HP管理サイト",
+      "category": "Webサイト",
+      "description": "公式HPの専用管理サイト\n管理サイトは、連携と念のため専用CMDを起動しないとアクセスできない設計\nGitからコードの書換を都度行わないように、ここから案件・配信の登録などを行える。\n突発的な配信などにも合わせて配信タイトルに専用タグがあった場合は自動で検知→ＨＰ内にも【配信中】の欄に表記",
+      "url": "",
+      "images": [
+        "images/0f77d4ce-bb66-4af4-89cd-e3a616c4d35f-f1aeac31-2330-4ff9-8e80-15856e327346.webp"
+      ],
+      "published": true
+    },
+    {
+      "id": "0ba8b49b-dbe9-4cb6-8f97-c759637db260",
+      "title": "しゅりプロ 公式ＨＰ",
+      "category": "Webサイト",
+      "description": "※所属クリエイター未掲載時\nサイトを開いた際の特殊ロードアニメーション処理\n各PFに合わせて閲覧可能な所属クリエイターの一覧/イベント情報",
+      "url": "",
+      "images": [
+        "images/0ba8b49b-dbe9-4cb6-8f97-c759637db260-dbe9ebb2-bc6b-419e-825c-1949ec85ffe9.webp",
+        "images/0ba8b49b-dbe9-4cb6-8f97-c759637db260-6aec2e71-f5a8-495a-bb0b-dc4be7cb9fde.webp",
+        "images/0ba8b49b-dbe9-4cb6-8f97-c759637db260-506a3950-df44-4977-a5a0-1ecfd68d17bd.webp"
+      ],
+      "published": true
+    },
+    {
+      "id": "0d81920d-6234-4580-b6de-0518ec86d7b7",
+      "title": "しゅりプロ 公式HP管理サイト",
+      "category": "Webサイト",
+      "description": "しゅりプロ公式HP専用サイト\nクリエイターの画像の登録/お知らせの登録などを1つのサイト内で行えるように設計",
+      "url": "",
+      "images": [
+        "images/0d81920d-6234-4580-b6de-0518ec86d7b7-c1dc0c1a-879f-4700-a7c5-ceeedac3f6d7.webp",
+        "images/0d81920d-6234-4580-b6de-0518ec86d7b7-5ac69603-ea93-463c-8dae-9285b5dab486.webp",
+        "images/0d81920d-6234-4580-b6de-0518ec86d7b7-1dbd56cc-7141-44ba-b9f9-2ada62715229.webp"
+      ],
+      "published": true
+    },
+    {
+      "id": "9c4555df-a815-497c-bb01-f0dfc21e3ba9",
+      "title": "業務委託用 スカウト専用マニュアルサイト",
+      "category": "Webサイト",
+      "description": "スカウトの業務委託者向け サイト\nやり方・TikTokバックステージ内の見方など",
+      "url": "",
+      "images": [
+        "images/9c4555df-a815-497c-bb01-f0dfc21e3ba9-a526e860-5269-41d6-968f-bbdf85cbfc7f.webp"
+      ],
+      "published": true
+    },
+    {
+      "id": "8f4306e5-20c0-492d-96d4-041596a200f9",
+      "title": "事務所各種ロゴ デザイン",
+      "category": "ロゴ",
+      "description": "TikTok 事務所ロゴ",
+      "url": "",
+      "images": [
+        "images/8f4306e5-20c0-492d-96d4-041596a200f9-8b9d3632-0f35-4a2f-8f83-cc542dcd159d.webp",
+        "images/8f4306e5-20c0-492d-96d4-041596a200f9-7e0086d9-5259-4279-b9d8-c1e829c487e4.webp",
+        "images/8f4306e5-20c0-492d-96d4-041596a200f9-01652116-9fed-41d5-b2c9-ac64fa936d90.webp"
+      ],
+      "published": true
+    },
+    {
+      "id": "4aa95aaa-1d94-4f63-9671-305493475f19",
+      "title": "大会用 チームロゴ",
+      "category": "ロゴ",
+      "description": "NEON 様\n大会チームロゴ",
+      "url": "",
+      "images": [
+        "images/4aa95aaa-1d94-4f63-9671-305493475f19-5b1230bb-0557-4842-aa39-79f1773ff73d.webp"
+      ],
+      "published": true
+    },
+    {
+      "id": "932882b7-48e6-4dea-a034-dfb03b13c7f8",
+      "title": "配信企画ロゴ",
+      "category": "Webサイト",
+      "description": "YouTube 企画ロゴ",
+      "url": "",
+      "images": [
+        "images/932882b7-48e6-4dea-a034-dfb03b13c7f8-587073a7-c1c2-4136-9f66-7de4eb065cbe.webp"
+      ],
+      "published": true
+    },
+    {
+      "id": "826f9c3d-14ca-4946-9232-b2b7a6cd03bb",
+      "title": "名前ロゴ",
+      "category": "Webサイト",
+      "description": "深月桜凪 様",
+      "url": "",
+      "images": [
+        "images/826f9c3d-14ca-4946-9232-b2b7a6cd03bb-b4b746c5-2b95-45bd-b311-81683145cfd3.webp"
+      ],
+      "published": true
+    },
+    {
+      "id": "b8239a68-a040-4fb6-8d0c-aeb1608a984e",
+      "title": "ゲーム内アイテム デザイン",
+      "category": "その他",
+      "description": "GTAストリーマーサーバー内 アイテムデザイン",
+      "url": "",
+      "images": [
+        "images/b8239a68-a040-4fb6-8d0c-aeb1608a984e-6e0820c6-5d92-49cb-b0cc-0fcfd97a5ca1.webp",
+        "images/b8239a68-a040-4fb6-8d0c-aeb1608a984e-60befdc9-4a49-44f3-9204-149185fb4ba3.webp",
+        "images/b8239a68-a040-4fb6-8d0c-aeb1608a984e-94d99d6a-ed64-48d7-a2df-f897b0c97c22.webp",
+        "images/b8239a68-a040-4fb6-8d0c-aeb1608a984e-ebaab601-ceb6-4454-91a8-fdba5cc15126.webp",
+        "images/b8239a68-a040-4fb6-8d0c-aeb1608a984e-a1a6c4fb-386e-42f8-8c7b-a842c5cda9db.webp"
+      ],
+      "published": true
+    },
+    {
+      "id": "8b01da73-84db-4ef7-b402-c498bdcfcaf9",
+      "title": "ゲーム内 ビジョン広告画像",
+      "category": "その他",
+      "description": "ストリーマーサーバー ゲーム内のビジョン用広告画像",
+      "url": "",
+      "images": [
+        "images/8b01da73-84db-4ef7-b402-c498bdcfcaf9-9e92c4f3-8013-4525-9155-066c267b59b4.webp"
+      ],
+      "published": true
+    },
+    {
+      "id": "8e8cc026-6ec4-4280-818a-cb6e0723091b",
+      "title": "ゲーム内 メニュー/イベント用 ロゴ",
+      "category": "その他",
+      "description": "GTAストリーマーサーバー内\n常設/イベントメニュー、イベントロゴ",
+      "url": "",
+      "images": [
+        "images/8e8cc026-6ec4-4280-818a-cb6e0723091b-3782feec-02c5-4ed2-a74c-b5911415401e.webp",
+        "images/8e8cc026-6ec4-4280-818a-cb6e0723091b-c52dd54d-05d6-4a96-b3c1-424df8f08234.webp",
+        "images/8e8cc026-6ec4-4280-818a-cb6e0723091b-ab3933e0-8693-4058-a086-662d8c1f1ba9.webp",
+        "images/8e8cc026-6ec4-4280-818a-cb6e0723091b-195a50bf-be19-4c67-acbc-103847145c31.webp"
+      ],
+      "published": true
+    },
+    {
+      "id": "a63e75a3-2d25-45f6-87df-f1c85879ee50",
+      "title": "名刺デザイン",
+      "category": "その他",
+      "description": "会社名刺 デザイン",
+      "url": "",
+      "images": [
+        "images/a63e75a3-2d25-45f6-87df-f1c85879ee50-65b06416-dee8-43ac-be39-20489dbf5fbe.webp"
+      ],
+      "published": true
+    },
+    {
+      "id": "a37ce93f-66dd-4346-93fd-33649843b90e",
+      "title": "店舗名刺 / 商品ポップデザイン",
+      "category": "その他",
+      "description": "店舗名刺 / 商品ポップデザイン(当時、販売していた商品の全商品)",
+      "url": "",
+      "images": [
+        "images/a37ce93f-66dd-4346-93fd-33649843b90e-39416e44-2741-4b78-8f43-86ed4785adb7.webp",
+        "images/a37ce93f-66dd-4346-93fd-33649843b90e-3bce8ce9-072f-4589-b8ec-15b1046db4b7.webp",
+        "images/a37ce93f-66dd-4346-93fd-33649843b90e-66b95a81-0ae1-4e4f-abaf-92fdd242b2ed.webp"
+      ],
+      "published": true
+    }
+  ]
 }
