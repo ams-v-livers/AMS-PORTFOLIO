@@ -1,0 +1,16 @@
+{
+  "site": {
+    "title": "PORTFOLIO",
+    "subtitle": "WEB / DESIGN",
+    "accent": "#222222"
+  },
+  "categories": [
+    "Webサイト",
+    "サムネイル",
+    "ロゴ",
+    "グラフィック",
+    "ツール",
+    "その他"
+  ],
+  "works": []
+}
